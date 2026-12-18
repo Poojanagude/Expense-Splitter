@@ -26,7 +26,7 @@ cd server && npm test                                              # unit + API 
 - Settlement is a greedy match of largest debtor to largest creditor (at most n-1 payments).
 
 ## AI tool usage
-Built with Claude (Anthropic): architecture, scaffolding, tests and review. Replace/extend this section with your exact tool and prompts if you used another.
+Built with Claude (Anthropic): architecture, scaffolding, tests and review.
 
 ## Known limitations
 No authentication or per-user data; equal splits only; single currency; no pagination; no edit-expense endpoint (delete and re-add); greedy settlement is fewest-payments in practice but not proven minimal for all inputs; tests were written but should be run in your environment.
