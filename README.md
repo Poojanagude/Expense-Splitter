@@ -10,12 +10,7 @@ cd client && npm install && npm run dev                            # UI on :5173
 cd server && npm test                                              # unit + API tests (in-memory Mongo)
 
 ```
-## Demo
-![Demo](docs/demo.gif)
 
-| Groups | Balances | Validation |
-|---|---|---|
-| ![](docs/screenshots/groups.png) | ![](docs/screenshots/balances.png) | ![](docs/screenshots/validation.png) |
 
 ## API
 | Method | Path | Purpose |
@@ -25,6 +20,10 @@ cd server && npm test                                              # unit + API 
 | GET/POST | /api/groups/:id/expenses | list / add (`description`, `amount`, `paidBy`, `participants[]`) |
 | DELETE | /api/groups/:id/expenses/:expenseId | remove expense |
 | GET | /api/groups/:id/balances | net balances + settlement transfers |
+
+## Screenshot
+<img width="507" height="841" alt="image" src="https://github.com/user-attachments/assets/f4aa8134-4fac-4a77-bad7-9cc4085ab965" />
+
 
 ## Design notes
 - Money is stored as integer cents; equal splits distribute leftover cents deterministically (no float drift).
