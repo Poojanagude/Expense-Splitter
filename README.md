@@ -8,7 +8,14 @@ Requires Node 18+ and MongoDB (local or Atlas).
 cd server && cp .env.example .env && npm install && npm run dev   # API on :5000
 cd client && npm install && npm run dev                            # UI on :5173 (proxies /api)
 cd server && npm test                                              # unit + API tests (in-memory Mongo)
+
 ```
+## Demo
+![Demo](docs/demo.gif)
+
+| Groups | Balances | Validation |
+|---|---|---|
+| ![](docs/screenshots/groups.png) | ![](docs/screenshots/balances.png) | ![](docs/screenshots/validation.png) |
 
 ## API
 | Method | Path | Purpose |
